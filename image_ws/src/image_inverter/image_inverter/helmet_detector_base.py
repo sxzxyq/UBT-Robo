@@ -107,7 +107,7 @@ class HelmetDetectorBase:
         prompt = (
             f"Your task is to act as a precise object detector.\n"
             f"In the image, find the exact location of ALL objects described as: '{instruction}'.\n"
-            f"The bounding box must be as tight as possible around ONLY A human.\n"
+            f"The bounding box must be as tight as possible around ONLY A {instruction}.\n"
             f"Return bboxes for ALL matching objects in this format:\n"
             '[{"bbox_2d": [x1,y1,x2,y2], "label": "A human"}, ...]'
             f"if no {instruction} existed in the image, just return 'NO'"
